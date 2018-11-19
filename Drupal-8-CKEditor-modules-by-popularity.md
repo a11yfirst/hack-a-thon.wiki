@@ -8,7 +8,7 @@
 | CKEditor Widgets  | 2,383  | 11K  | NA  |   |
 | Balloon Panel  |  1,638 | 8K  | 8.x 1.1 June 2016  |   |
 | Upload Image  | 1,521  | 21K  | 8.x-1.5 Dec 2017  |   |
-| YouTube  | 1,505  | 12K  | 8.x-1.1  | March 2017  |
+| YouTube  | 1,505  | 12K  | 8.x-1.1 March 2017  |     |
 | Accessibility Editor  | 1,318  | 7K  | 8.x 1.0  |   |
 | Code Snippet  | 1,293  | 35K  | 8.x 1.6 June 2016  |   |
 | Notification  | 1K  | 33K  | 8.x 1.0 Mar 2016  |   |
