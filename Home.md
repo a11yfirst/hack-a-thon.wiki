@@ -15,7 +15,7 @@
 1. User Interface 
 
 ## Next Steps
-1. Update current Drupal-plugin
+1. Update current Drupal-plugin (Nick, Jon G., John B.)
     * Enable the A11yFirst skin
     * Test plug-ins with CKeditor 11
     * Plug-ins
@@ -23,14 +23,14 @@
         * Character Styling
       * Help (including refactoring help)
     * Removing format/styles plug-in
-1. Drupal A11yFirst Link
-    * Design
-    * Coding
+1. Modifying text format Toolbar (Robert, Nick)
+1. Drupal A11yFirst Link 
+    * Design (Nick, Dena, Lucy)
+    * Coding (Nick, Robert)
 1. Drupal A11yFirst Image Plug-in
     * Design
     * Coding
-1. Modifying text format Toolbar
-1. A11yFirst 
+1. A11yFirst training resources
   
        
 
