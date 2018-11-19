@@ -1,23 +1,27 @@
-Update Jason Proctor's Drupal plugin (inc headings)
+(1) Update Jason Proctor's Drupal plugin (inc headings) - Nick, Jon G
 * Add skin (CSS fixes)
-* Add cpPlugins
+* Heading / para, Character style, Help
 * Rm format, styles buttons
 
-Drupal A11yFirst Link Plugin
-* design
-* coding
-
-Drupal A11yFirst Image Plugin
-* design
-* coding
-
-Drupal A11yFirst help (might have been some CSS issues? Could be something that used to be core but isn't now?)
+(1a) Drupal A11yFirst help - Nick, Jon G
+(might have been some CSS issues? Could be something that used to be core but isn't now?)
 * The skin should affect the help problem
+* Figure out how to make it more modular
 
-Modifying HTML/Basic Toolbar Config = Provide a text format
+(2) Drupal A11yFirst Link Plugin - Nick, Jon G
+* design
+* coding
 
-Training materials
+(3) Drupal A11yFirst Image Plugin - Nick, Jon G
+* design
+* coding
+
+(4) Modifying HTML/Basic Toolbar Config = Provide a text format
+
+Training materials - Jon
 * Getting Started video
 * A11y training badge for WYSIWYG editors
 
-Figure out what else could overwrite it
+Figure out what else could overwrite things
+
+Finish one thing and package for distribution before looking at others
