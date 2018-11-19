@@ -1,6 +1,7 @@
-Update Jason Proctor's Drupal plugin
+Update Jason Proctor's Drupal plugin (inc headings)
 * Add skin (CSS fixes)
 * Add cpPlugins
+* Rm format, styles buttons
 
 Drupal A11yFirst Link Plugin
 * design
