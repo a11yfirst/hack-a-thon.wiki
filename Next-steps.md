@@ -2,6 +2,7 @@
 * Add skin (CSS fixes)
 * Heading / para, Character style, Help
 * Rm format, styles buttons
+
 Ideally there would be a .html file for reference in the repository that has no Drupal code at all - something with refs to the CKEditor JavaScript that behaves how we want it to behave - John B
 
 (1a) Drupal A11yFirst help - Nick, Jon G
