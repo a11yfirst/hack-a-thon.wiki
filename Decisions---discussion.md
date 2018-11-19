@@ -8,7 +8,7 @@ Roadmap:
 * make the module container
 * add a11yfirst to ckeditor plugins
 * add a11yfirst to text format options
-* make an editor view
+* make an editor view with toolbar preset
 
 These can be done in parallel
 
