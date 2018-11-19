@@ -26,10 +26,10 @@
 1. Modifying text format Toolbar (Robert, Nick)
 1. Drupal A11yFirst Link 
     * Design (Nick, Dena, Lucy)
-    * Coding (Nick, Robert)
+    * Coding (Nick, Robert, Jon)
 1. Drupal A11yFirst Image Plug-in
-    * Design
-    * Coding
+    * Design (Nick, Dean, Lucy)
+    * Coding (Nick, Robert, Jon)
 1. A11yFirst training resources
   
        
