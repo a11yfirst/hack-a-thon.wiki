@@ -1,7 +1,7 @@
 (1) Update Jason Proctor's Drupal plugin (inc headings) - Nick, Jon G, John B - End of December
 * Add skin (CSS fixes)
 * Heading / para, Character style, Help
-* Rm format, styles buttons
+* Rm format, styles buttons - Robert?
 
 Ideally there would be a .html file for reference in the repository that has no Drupal code at all - something with refs to the CKEditor JavaScript that behaves how we want it to behave - John B
 
@@ -12,7 +12,7 @@ Ideally there would be a .html file for reference in the repository that has no 
 * Figure out how to make it more modular
 
 (2) Modifying HTML/Basic Toolbar Config = Provide a text format - Robert
-* Robert may have found something
+* Robert may have found something to remove conflicting options
 * He'll need Nick's bootstrap code to build on top of
 
 (3) Drupal A11yFirst Link Plugin - Nick, Jon G, Robert - End of January
