@@ -11,7 +11,9 @@ Ideally there would be a .html file for reference in the repository that has no 
 * The skin should affect the help problem
 * Figure out how to make it more modular
 
-(2) Modifying HTML/Basic Toolbar Config = Provide a text format
+(2) Modifying HTML/Basic Toolbar Config = Provide a text format - Robert
+* Robert may have found something
+* He'll need Nick's bootstrap code to build on top of
 
 (3) Drupal A11yFirst Link Plugin - Nick, Jon G, Robert - End of January
 * design
