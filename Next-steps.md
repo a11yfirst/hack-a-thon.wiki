@@ -1,4 +1,4 @@
-(1) Update Jason Proctor's Drupal plugin (inc headings) - Nick, Jon G
+(1) Update Jason Proctor's Drupal plugin (inc headings) - Nick, Jon G, John B
 * Add skin (CSS fixes)
 * Heading / para, Character style, Help
 * Rm format, styles buttons
@@ -8,7 +8,7 @@
 * The skin should affect the help problem
 * Figure out how to make it more modular
 
-(2) Drupal A11yFirst Link Plugin - Nick, Jon G
+(2) Drupal A11yFirst Link Plugin - Nick, Jon G, Robert
 * design
 * coding
 
