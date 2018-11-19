@@ -5,7 +5,14 @@
 * Add A11yFirst to the drop box of CKEditor
 
 Roadmap:
-0) make the module container
-1) add a11yfirst to ckeditor plugins
-2) add a11yfirst to text format options
-3) make an editor view
+* make the module container
+* add a11yfirst to ckeditor plugins
+* add a11yfirst to text format options
+* make an editor view
+
+These can be done in parallel
+
+Can we replace the CKEditor format menu with our heading/format menu?
+How do we replace CKEditor's link plugin?
+How do replace CKEditor's image plugin?
+How does that change the stock stuff?
