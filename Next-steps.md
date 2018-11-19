@@ -13,8 +13,10 @@ Drupal A11yFirst Image Plugin
 Drupal A11yFirst help (might have been some CSS issues? Could be something that used to be core but isn't now?)
 * The skin should affect the help problem
 
-Modifying HTML/Basic Toolbar Config
+Modifying HTML/Basic Toolbar Config = Provide a text format
 
 Training materials
+* Getting Started video
+* A11y training badge for WYSIWYG editors
 
 Figure out what else could overwrite it
