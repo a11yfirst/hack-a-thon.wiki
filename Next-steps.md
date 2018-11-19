@@ -14,3 +14,7 @@ Drupal A11yFirst help (might have been some CSS issues? Could be something that 
 * The skin should affect the help problem
 
 Modifying HTML/Basic Toolbar Config
+
+Training materials
+
+Figure out what else could overwrite it
