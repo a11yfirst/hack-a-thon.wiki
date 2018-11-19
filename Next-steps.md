@@ -1,4 +1,4 @@
-(1) Update Jason Proctor's Drupal plugin (inc headings) - Nick, Jon G, John B
+(1) Update Jason Proctor's Drupal plugin (inc headings) - Nick, Jon G, John B - End of December
 * Add skin (CSS fixes)
 * Heading / para, Character style, Help
 * Rm format, styles buttons
@@ -11,15 +11,16 @@ Ideally there would be a .html file for reference in the repository that has no 
 * The skin should affect the help problem
 * Figure out how to make it more modular
 
-(2) Drupal A11yFirst Link Plugin - Nick, Jon G, Robert
+(2) Modifying HTML/Basic Toolbar Config = Provide a text format
+
+(3) Drupal A11yFirst Link Plugin - Nick, Jon G, Robert - End of January
 * design
 * coding
 
-(3) Drupal A11yFirst Image Plugin - Nick, Jon G
+(4) Drupal A11yFirst Image Plugin - Nick, Jon G - 
 * design
 * coding
 
-(4) Modifying HTML/Basic Toolbar Config = Provide a text format
 
 Training materials - Jon
 * Getting Started video
