@@ -5,6 +5,7 @@
 * Jon Gunderson
 * John Barclay
 * Dena Strong
+* Nicholas Hoyt
 
 ## Goals
 1. CkEditor Configuration (Role Dependent)
