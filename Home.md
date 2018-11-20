@@ -1,11 +1,11 @@
 ## Present
 * John Barclay
-* Robert Slater
-* Jemma Ku
 * Jon Gunderson
-* John Barclay
-* Dena Strong
 * Nicholas Hoyt
+* Jemma Ku
+* Mark McCarthy
+* Robert Slater
+* Dena Strong
 
 ## Goals
 1. CkEditor Configuration (Role Dependent)
